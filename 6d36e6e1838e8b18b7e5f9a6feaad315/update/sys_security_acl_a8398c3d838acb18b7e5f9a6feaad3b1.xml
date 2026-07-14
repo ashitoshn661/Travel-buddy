@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow read for records in u_book_buyer, for users with role demo_book_read.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>u_book_buyer</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-13 10:31:02</sys_created_on>
+        <sys_id>a8398c3d838acb18b7e5f9a6feaad3b1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>u_book_buyer</sys_name>
+        <sys_package display_value="TravelBuddy" source="x_2062028_travel_0">6d36e6e1838e8b18b7e5f9a6feaad315</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TravelBuddy">6d36e6e1838e8b18b7e5f9a6feaad315</sys_scope>
+        <sys_update_name>sys_security_acl_a8398c3d838acb18b7e5f9a6feaad3b1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-13 10:31:02</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

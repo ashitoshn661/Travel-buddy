@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="db70adb983460f18b7e5f9a6feaad341" label="Trip Feedback" max_length="40" name="x_2062028_travel_0_trip_feedback" type="collection">
+        <element label="Trip Request" max_length="32" name="u_trip_request" reference="x_2062028_travel_0_travel_request" type="reference"/>
+        <element label="Buddy Reviewed" max_length="32" name="u_buddy" reference="sys_user" type="reference"/>
+        <element label="Comments" max_length="40" name="u_comments" type="string"/>
+        <element label="Rating" max_length="40" name="u_rating" type="integer"/>
+        <index name="index">
+            <element name="u_buddy"/>
+        </index>
+        <index name="index2">
+            <element name="u_trip_request"/>
+        </index>
+    </element>
+</database>

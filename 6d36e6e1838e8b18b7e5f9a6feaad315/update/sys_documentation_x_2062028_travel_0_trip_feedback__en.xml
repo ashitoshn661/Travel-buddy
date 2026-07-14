@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Trip Feedback" language="en" table="x_2062028_travel_0_trip_feedback">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Trip Feedback</label>
+            <language>en</language>
+            <name>x_2062028_travel_0_trip_feedback</name>
+            <plural>Trip Feedbacks</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-13 17:12:57</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Trip Feedback</sys_name>
+            <sys_package display_value="TravelBuddy" source="x_2062028_travel_0">6d36e6e1838e8b18b7e5f9a6feaad315</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TravelBuddy">6d36e6e1838e8b18b7e5f9a6feaad315</sys_scope>
+            <sys_update_name>sys_documentation_x_2062028_travel_0_trip_feedback__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-13 17:12:57</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
