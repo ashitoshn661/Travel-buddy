@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="a0fd51f583460f18b7e5f9a6feaad32e" label="Location Itineraries" max_length="40" name="x_2062028_travel_0_location_itineraries" type="collection">
+        <element label="Itinerary Name" max_length="40" name="u_name" type="string"/>
+        <element label="Description" max_length="8000" name="u_description" type="html"/>
+        <element label="Location" max_length="32" name="u_location" reference="cmn_location" type="reference"/>
+        <element label="Estimated Hours" max_length="40" name="u_est_hours" type="integer"/>
+        <index name="index">
+            <element name="u_location"/>
+        </index>
+    </element>
+</database>
